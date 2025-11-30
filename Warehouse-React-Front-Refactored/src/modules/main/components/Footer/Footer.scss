@@ -1,0 +1,30 @@
+// Footer component styles
+@use '../../../../styles/tokens' as *;
+@use 'sass:map';
+
+.cat-footer {
+  background-color: $bg-dark;
+  color: white;
+  padding: 1rem $spacer;
+  text-align: center;
+  font-size: 0.875rem;
+  border-top: 1px solid rgba(white, 0.1);
+
+  .left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  strong {
+    margin-right: 0.5rem;
+  }
+}
+
+// Responsive adjustments
+@media (max-width: map.get($grid-breakpoints, md)) {
+  .cat-footer {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.75rem;
+  }
+}

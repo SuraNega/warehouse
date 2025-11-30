@@ -1,0 +1,1 @@
+export { default as OutboundOrders } from './OutboundOrders'

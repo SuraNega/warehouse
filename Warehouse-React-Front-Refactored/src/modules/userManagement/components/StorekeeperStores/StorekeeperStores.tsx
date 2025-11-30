@@ -1,0 +1,1 @@
+export const StorekeeperStores = () => <div>Storekeeper Stores Page</div>

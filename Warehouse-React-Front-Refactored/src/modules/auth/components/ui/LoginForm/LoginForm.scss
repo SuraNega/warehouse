@@ -1,0 +1,154 @@
+.login-form {
+  max-width: 400px;
+  width: 100%;
+  margin: 2em auto;
+  text-align: center;
+  padding: 0 1em;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 2em;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.logo-header {
+  text-align: center;
+  margin-bottom: 2em;
+
+  .logo-image {
+    width: 120px;
+    height: auto;
+    margin-bottom: 0.5em;
+  }
+
+  h1 {
+    font-size: 1.2em;
+    color: #666;
+    margin: 0;
+    font-weight: normal;
+  }
+}
+
+.card-title {
+  font-weight: lighter;
+  font-size: large;
+  margin-bottom: 1em;
+  color: #333;
+}
+
+.form-field {
+  margin-bottom: 1em;
+  text-align: left;
+}
+
+.input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+input {
+  width: 100%;
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+}
+
+input.error {
+  border-color: #f44336;
+}
+
+.icon {
+  position: absolute;
+  right: 10px;
+  font-size: 1.2em;
+}
+
+.icon-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: absolute;
+  right: 10px;
+  font-size: 1.2em;
+}
+
+.error-message {
+  color: #f44336;
+  font-size: 0.875em;
+  margin-top: 0.25em;
+}
+
+.general-error {
+  background-color: #ffebee;
+  border: 1px solid #f44336;
+  border-radius: 4px;
+  padding: 0.75em;
+  margin-bottom: 1em;
+  text-align: center;
+}
+
+.spinner {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  border-top-color: transparent;
+  animation: spin 1s ease-in-out infinite;
+  margin-right: 0.5em;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.login-button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 0.75em 1.5em;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1em;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.login-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.login-button:hover:not(:disabled) {
+  background-color: #45a049;
+}
+
+// Responsive design
+@media (max-width: 480px) {
+  .login-form {
+    max-width: 90%;
+    margin: 1em auto;
+  }
+
+  .card {
+    padding: 1.5em;
+  }
+
+  .logo-header .logo {
+    font-size: 2em;
+  }
+
+  .logo-header h1 {
+    font-size: 1em;
+  }
+}

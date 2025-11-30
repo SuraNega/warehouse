@@ -1,0 +1,112 @@
+// Header component styles
+@use '../../../../styles/tokens' as *;
+@use 'sass:map';
+
+.cat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+  background-color: $primary-color;
+  color: white;
+  padding: 0 $spacer;
+  box-shadow: $box-shadow;
+  position: relative;
+  z-index: map.get($z-indexes, fixed);
+}
+
+.cat-header-left,
+.cat-header-right {
+  display: flex;
+  align-items: center;
+}
+
+.cat-header-left {
+  .header-text {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-right: $spacer;
+  }
+
+  .logo {
+    width: 40px;
+    height: 40px;
+    margin-right: $spacer;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  .toggle-menu-button {
+    margin-right: $spacer;
+
+    .icon {
+      color: white;
+      cursor: pointer;
+      padding: 0.5rem;
+      border-radius: $border-radius;
+      transition: background-color 0.2s ease;
+
+      &:hover {
+        background-color: rgba(white, 0.1);
+      }
+    }
+  }
+}
+
+.cat-header-right {
+  .right-menu {
+    margin-left: $spacer;
+
+    .icon {
+      position: relative;
+      color: white;
+      cursor: pointer;
+      padding: 0.5rem;
+      border-radius: $border-radius;
+      transition: background-color 0.2s ease;
+
+      &:hover {
+        background-color: rgba(white, 0.1);
+      }
+
+      .badge {
+        position: absolute;
+        top: 0;
+        right: 0;
+        background-color: $danger-color;
+        color: white;
+        border-radius: 50%;
+        width: 18px;
+        height: 18px;
+        font-size: 0.75rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+      }
+    }
+
+    .user-name {
+      margin-right: 0.5rem;
+    }
+  }
+}
+
+// Responsive adjustments
+@media (max-width: map.get($grid-breakpoints, md)) {
+  .cat-header {
+    padding: 0 0.5rem;
+  }
+
+  .cat-header-left .header-text {
+    display: none;
+  }
+
+  .cat-header-left .logo {
+    margin-right: 0.5rem;
+  }
+}

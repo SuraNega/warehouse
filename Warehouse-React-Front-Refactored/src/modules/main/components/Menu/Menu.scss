@@ -1,0 +1,53 @@
+// Menu component styles
+@use '../../../../styles/tokens' as *;
+@use 'sass:map';
+
+.menu-sidebar {
+  width: 250px;
+  background-color: $bg-primary;
+  border-right: 1px solid rgba(0, 0, 0, 0.1);
+  transition: width 0.3s ease;
+
+  &.hidden {
+    width: 0;
+    overflow: hidden;
+  }
+}
+
+.menu-content {
+  padding: $spacer;
+}
+
+// Menu item styles
+.menu-item {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: $text-primary;
+  text-decoration: none;
+  border-radius: $border-radius;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: $bg-secondary;
+    color: $primary-color;
+  }
+
+  &.active {
+    background-color: rgba($primary-color, 0.1);
+    color: $primary-color;
+    font-weight: 500;
+  }
+}
+
+// Responsive adjustments
+@media (max-width: map.get($grid-breakpoints, md)) {
+  .menu-sidebar {
+    width: 100%;
+    position: relative;
+
+    &.hidden {
+      width: 0;
+      height: 0;
+    }
+  }
+}
